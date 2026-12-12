@@ -1,37 +1,46 @@
-<h1 align="center">Hi 👋, I'm Tom aka A Cunt.</h1>
+# Hi 👋, I'm Tom
 
-<p align="left"> <a href="https://twitter.com/Mad_Tom05" target="blank"><img src="https://img.shields.io/twitter/follow/Mad_Tom05?logo=twitter&style=for-the-badge" alt="Mad_Tom05" /></a> </p>
+Hobbyist Software Developer, Linux enthusiast, serial tinkerer and Bioveterinary Sciences student.
 
-- 🔭 I’m currently working on [Shit ig](https://youtube.com/Mad_TomO5)
+I spend a lot of my time building things, experimenting with technology, self-hosting services and occasionally wondering why something that worked five minutes ago has suddenly stopped working.
 
-- 📫 How to reach me **tom.sykes@pythonastudios.com**
+I'm particularly interested in the overlap between software development and veterinary medicine — building tools and systems that can actually be useful in clinical practice, animal health and welfare.
 
-- ⚡ Fun fact **I Love Rain (https://rain.tom-sykes.co.uk), i'm lil bit gay, I'm Studying BSc (Hons) Bioveterinary Sciecnes, I Also have a Level 2 Distinction, and a Level 3 MMM In Animal Management.**
+### 🔭 What I'm working on
 
-- 🐕 Emergency and Critical Care (ECC) / Out-of-Hours (OOH) Veterinary Care Assistant
+- **Kestrel** – An open-source veterinary technology platform, bringing together projects including AgriVetOS, Welfur and VetETA.
+- **Pythona Studios** – My home for various software projects, experiments and other things I've decided to build.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/Mad_Tom05" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Mad_Tom05" height="30" width="40" /></a>
-<a href="https://instagram.com/Mad_Tom05" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Mad_Tom05" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/Mad_TomO5" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="Mad_Tom05" height="30" width="40" /></a>
-<a href="https://g9.yt/psdcrd" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="Pythona Studios Discord Bitch" height="30" width="40" /></a>
-</p>
+### 💻 Interests & Technologies
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> 
-<a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="40" height="40"/> </a> 
-  <a href="https://www.php.net/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="40" height="40"/> </a> 
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> 
-    <a href="https://www.vscode.dev/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original-wordmark.svg" alt="VSCODE" width="40" height="40"/> </a> 
-   </p>
+- **Development:** Web development, APIs, React, TypeScript, JavaScript, PHP and Python.
+- **Infrastructure:** Linux, Proxmox, virtualisation, networking and self-hosting.
+- **Databases:** MySQL, PostgreSQL and database design.
+- **Other things:** Open-source software, automation, homelabs, hardware and generally making technology do things it probably wasn't originally intended to do.
 
-<h3 align="left">Support:</h3>
-<p><a href="hhttps://www.buymeacoffee.com/PythonaStudios"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="buy-me-a-coffee" /></a><a href="https://www.paypal.com/paypalme/pythonastudiosgb"> <img align="left" src="https://i.ibb.co/fdpj8p8/paypal-donate-button.png" height="50" width="210" alt="paypal" /></a><a href="https://www.patreon.com/PythonaStudios"> <img align="left" src="https://i.ibb.co/hZVcbq9/patreon-button.png" height="50" width="210" alt="patreon" /></a></p>
+### 🐾 A bit outside of development
 
-Icode.<br> 
-And other stuff Read it on my website lazy shits<br> 
-<a href="//tom-sykes.co.uk">tom-sykes.co.uk</a><br> 
-<a href="//tomsykes.gay">tomsykes.gay</a><br> 
-<a href="//tomsykes.shop">tomsykes.shop</a>
-<a href="//tomsykes.uk">tomsykes.uk</a>
+I'm also studying BSc (Hons) Bioveterinary Sciences and working as an Emergency and Critical Care / Out-of-Hours Veterinary Care Assistant.
+
+My main veterinary interests are Emergency and Critical Care (ECC), intensive care, farm animal medicine and veterinary technology.
+I've been working and learning with/about animals since 2021, and is the main thing i do day-to-day. 
+
+Longer term, I'd love to bring more of my development work into veterinary practice. There's plenty of room for better software, better systems and generally less painful ways of doing things.
+
+### 🌐 Elsewhere on the internet
+
+- Website: [tom-sykes.co.uk](https://tom-sykes.co.uk)
+- Pythona Studios: [pythonastudios.com](https://pythonastudios.com)
+- Personal: [tomsykes.gay](https://tomsykes.gay)
+- Shop: [tomsykes.shop](https://tomsykes.shop)
+- UK: [tomsykes.uk](https://tomsykes.uk)
+
+### 📬 Get in touch
+
+- Email: tomsykes\@pluto.management
+- Instagram: [@Mad_Tom05](https://instagram.com/Mad_Tom05)
+- YouTube: [Mad_TomO5](https://www.youtube.com/c/Mad_TomO5)
+
+---
+
+*I code. I tinker. I break things. Sometimes I even finish projects.*
